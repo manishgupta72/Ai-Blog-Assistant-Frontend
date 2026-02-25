@@ -24,7 +24,7 @@
     "html-to-draftjs": "^1.5.0",
     "lexical": "^0.31.1",
     "lucide-react": "^0.485.0",
-    "next": "15.2.4",
+    "next": "16.1.5",
     "quill": "^2.0.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
